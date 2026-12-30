@@ -1,0 +1,30 @@
+{
+  "products": [
+    { "id": 1, "name": "Ceramic Mug", "image": "", "price": 8.5, "category": "Kitchen", "quantity": 40, "available": true },
+    { "id": 2, "name": "Wooden Cutting Board", "image": "", "price": 18, "category": "Kitchen", "quantity": 22, "available": true },
+    { "id": 3, "name": "Soap Dispenser", "image": "", "price": 12, "category": "Kitchen", "quantity": 4, "available": true },
+    { "id": 4, "name": "Scented Candle", "image": "", "price": 14.5, "category": "Decor", "quantity": 35, "available": true },
+    { "id": 5, "name": "Plant Pot", "image": "", "price": 11, "category": "Decor", "quantity": 3, "available": true },
+    { "id": 6, "name": "Wall Frame", "image": "", "price": 16, "category": "Decor", "quantity": 0, "available": true },
+    { "id": 7, "name": "Cozy Cushion", "image": "", "price": 20, "category": "Living", "quantity": 18, "available": true },
+    { "id": 8, "name": "Table Lamp", "image": "", "price": 35, "category": "Living", "quantity": 9, "available": true },
+    { "id": 9, "name": "Woven Basket", "image": "", "price": 24, "category": "Living", "quantity": 14, "available": true },
+    { "id": 10, "name": "Throw Blanket", "image": "", "price": 42, "category": "Living", "quantity": 6, "available": false },
+    { "id": 11, "name": "Glass Jar Set", "image": "", "price": 15, "category": "Kitchen", "quantity": 28, "available": true },
+    { "id": 12, "name": "Wall Clock", "image": "", "price": 27, "category": "Decor", "quantity": 7, "available": true }
+  ],
+  "orders": [
+    { "id": 1001, "customer": "Lina Hassan", "email": "lina@example.com", "daysAgo": 8, "status": "Delivered", "items": [{ "name": "Ceramic Mug", "price": 8.5, "qty": 2 }, { "name": "Cozy Cushion", "price": 20, "qty": 1 }] },
+    { "id": 1002, "customer": "Omar Saleh", "email": "omar@example.com", "daysAgo": 7, "status": "Delivered", "items": [{ "name": "Table Lamp", "price": 35, "qty": 1 }] },
+    { "id": 1003, "customer": "Sara Nasser", "email": "sara@example.com", "daysAgo": 6, "status": "Delivered", "items": [{ "name": "Scented Candle", "price": 14.5, "qty": 3 }] },
+    { "id": 1004, "customer": "Khaled Amin", "email": "khaled@example.com", "daysAgo": 6, "status": "Cancelled", "items": [{ "name": "Wall Clock", "price": 27, "qty": 1 }] },
+    { "id": 1005, "customer": "Noor Yassin", "email": "noor@example.com", "daysAgo": 5, "status": "Delivered", "items": [{ "name": "Wooden Cutting Board", "price": 18, "qty": 2 }, { "name": "Soap Dispenser", "price": 12, "qty": 1 }] },
+    { "id": 1006, "customer": "Yusuf Karam", "email": "yusuf@example.com", "daysAgo": 4, "status": "Processing", "items": [{ "name": "Woven Basket", "price": 24, "qty": 2 }] },
+    { "id": 1007, "customer": "Hana Fares", "email": "hana@example.com", "daysAgo": 3, "status": "Delivered", "items": [{ "name": "Cozy Cushion", "price": 20, "qty": 4 }] },
+    { "id": 1008, "customer": "Ali Darwish", "email": "ali@example.com", "daysAgo": 2, "status": "Processing", "items": [{ "name": "Table Lamp", "price": 35, "qty": 2 }, { "name": "Plant Pot", "price": 11, "qty": 2 }] },
+    { "id": 1009, "customer": "Mariam Zaid", "email": "mariam@example.com", "daysAgo": 2, "status": "Pending", "items": [{ "name": "Throw Blanket", "price": 42, "qty": 1 }] },
+    { "id": 1010, "customer": "Tariq Mansour", "email": "tariq@example.com", "daysAgo": 1, "status": "Pending", "items": [{ "name": "Glass Jar Set", "price": 15, "qty": 3 }] },
+    { "id": 1011, "customer": "Rana Odeh", "email": "rana@example.com", "daysAgo": 1, "status": "Processing", "items": [{ "name": "Wall Frame", "price": 16, "qty": 2 }] },
+    { "id": 1012, "customer": "Sami Khoury", "email": "sami@example.com", "daysAgo": 0, "status": "Pending", "items": [{ "name": "Ceramic Mug", "price": 8.5, "qty": 4 }, { "name": "Scented Candle", "price": 14.5, "qty": 1 }] }
+  ]
+}
